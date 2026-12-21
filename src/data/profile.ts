@@ -10,20 +10,19 @@ export type LinkItem = {
 export type Profile = {
   name: string;
   bio: string;
-  image: string; // public/ 기준 경로
+  image: string; // public/ 기준 경로 또는 next.config.ts 에 허용된 외부 URL
 };
 
-// TODO: 아래는 보여 주기용 더미 값입니다. 실제 이름·소개·사진·주소로 바꿔 주세요.
 export const profile: Profile = {
   name: "최진서",
   bio: "전통을 살릴 영웅",
-  image: "/profile.svg",
+  image: "/로고 수정수정.png",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com/" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
-  { id: "blog", title: "Blog", url: "https://example.com/" },
+  { id: "instagram", title: "📸 인스타", url: "https://www.instagram.com/ittohan.mag/" },
+  { id: "naver-blog", title: "📝 블로그", url: "https://blog.naver.com/gaon456" },
+  { id: "youtube", title: "🎬 유튜브", url: "https://www.youtube.com/watch?v=8nxt-JVQ6m4&t=1s" },
 ];
 
 export function findLink(id: string): LinkItem | undefined {
